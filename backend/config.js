@@ -20,7 +20,7 @@ function parseTrustProxy(value) {
     return true;
   }
 
-  if (/^\\d+$/.test(value)) {
+  if (/^\d+$/.test(value)) {
     return Number(value);
   }
 
@@ -42,7 +42,6 @@ const config = {
   env,
   port,
   dataDir,
-
   databaseUrl: process.env.DATABASE_URL || null,
 
   jwtSecret: process.env.JWT_SECRET || 'local-development-secret',
